@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Lanche Z | Hamburgueria e Lanches em Mongaguá - SP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Bebas Neue', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brandred: {
+              400: '#F87171',
+              500: '#EF4444',
+              600: '#DC2626',
+            },
+            cheddar: {
+              400: '#FBBF24',
+              500: '#F59E0B',
+            },
+            coal: {
+              950: '#09090B',
+              900: '#121216',
+              800: '#1C1C22',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-coal-950 text-zinc-100 font-sans antialiased selection:bg-cheddar-500 selection:text-coal-950">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 z-50 bg-coal-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-cheddar-500 flex items-center justify-center text-coal-950 font-display text-2xl tracking-wide">
+          LZ
+        </div>
+        <div>
+          <span class="font-display text-2xl tracking-wider uppercase text-white block leading-none">Super Lanche Z</span>
+          <span class="text-[11px] text-cheddar-400 tracking-widest uppercase">Mongaguá • SP</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+        <a href="#cardapio" class="hover:text-cheddar-400 transition">Cardápio</a>
+        <a href="#modalidades" class="hover:text-cheddar-400 transition">Atendimento</a>
+        <a href="#avaliacoes" class="hover:text-cheddar-400 transition">Avaliações</a>
+        <a href="#localizacao" class="hover:text-cheddar-400 transition">Localização</a>
+      </nav>
+
+      <a href="https://wa.me/5513991260295?text=Ol%C3%A1!%20Vi%20o%20site%20do%20Super%20Lanche%20Z%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" class="bg-cheddar-500 hover:bg-cheddar-400 text-coal-950 font-bold text-sm px-5 py-2.5 rounded-lg transition flex items-center gap-2 shadow-lg shadow-cheddar-500/10">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span>Pedir Agora</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1920&q=80" alt="Hambúrguer artesanal suculento" class="w-full h-full object-cover opacity-25">
+      <div class="absolute inset-0 bg-gradient-to-t from-coal-950 via-coal-950/80 to-coal-950/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-zinc-900/90 border border-zinc-800 text-xs font-medium text-cheddar-400 mb-6">
+          <i class="fa-solid fa-star text-cheddar-400"></i>
+          <span>4,7 estrelas no Google • 435 avaliações</span>
+        </div>
+
+        <h1 class="font-display text-6xl sm:text-7xl md:text-8xl tracking-wide uppercase text-white leading-[0.98] mb-6">
+          Lanches caprichados e <span class="text-cheddar-400">no ponto até a madrugada.</span>
+        </h1>
+
+        <p class="text-zinc-300 text-lg sm:text-xl leading-relaxed mb-8">
+          No <strong>Super Lanche Z</strong>, em Mongaguá, você aproveita lanches bem servidos para consumir no local, levar para viagem ou pedir por entrega — com funcionamento até <strong>02:30</strong>.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#pedido-rapido" class="bg-cheddar-500 hover:bg-cheddar-400 text-coal-950 font-bold px-8 py-4 rounded-xl text-center transition text-base flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Montar Pedido no WhatsApp
+          </a>
+          <a href="#cardapio" class="bg-coal-800 hover:bg-zinc-700 text-white border border-zinc-700 font-semibold px-8 py-4 rounded-xl text-center transition text-base">
+            Ver Destaques do Cardápio
+          </a>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-zinc-800/80 grid grid-cols-3 gap-4 text-sm">
+          <div>
+            <p class="text-cheddar-400 font-display text-3xl tracking-wide">4,7 ★</p>
+            <p class="text-zinc-400 text-xs mt-0.5">435 Avaliações</p>
+          </div>
+          <div>
+            <p class="text-white font-display text-3xl tracking-wide">ATÉ 02:30</p>
+            <p class="text-zinc-400 text-xs mt-0.5">Madrugada em Mongaguá</p>
+          </div>
+          <div>
+            <p class="text-white font-display text-3xl tracking-wide">R$ 20–40</p>
+            <p class="text-zinc-400 text-xs mt-0.5">Média por Pessoa</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cardápio em Destaque -->
+  <section id="cardapio" class="py-20 bg-coal-900 border-y border-zinc-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-14">
+        <span class="text-cheddar-400 text-xs font-bold uppercase tracking-widest">Cardápio</span>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-white mt-2">Os favoritos da casa</h2>
+        <p class="text-zinc-400 text-sm mt-3">Clique em qualquer opção para já iniciar seu pedido direto no WhatsApp.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-coal-950 border border-zinc-800 hover:border-cheddar-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-cheddar-400 group-hover:bg-cheddar-500 group-hover:text-coal-950 transition">
+              <i class="fa-solid fa-burger text-xl"></i>
+            </div>
+            <span class="font-display text-2xl text-cheddar-400 tracking-wide">R$ 24</span>
+          </div>
+          <h3 class="font-display text-2xl tracking-wide uppercase text-white mb-2">X-Burger Especial Z</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Pão macio, hambúrguer suculento no ponto certo, queijo derretido, salada fresca e molho da casa.</p>
+          <button onclick="selecionarItem('X-Burger Especial Z')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-cheddar-500 hover:text-coal-950 text-zinc-200 text-sm font-semibold transition">
+            Pedir este lanche
+          </button>
+        </div>
+
+        <div class="bg-coal-950 border-2 border-cheddar-500 rounded-2xl p-6 transition relative group">
+          <span class="absolute -top-3 right-6 bg-cheddar-500 text-coal-950 text-[11px] font-bold uppercase px-3 py-0.5 rounded-full">Mais Pedido</span>
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-cheddar-500/10 flex items-center justify-center text-cheddar-400">
+              <i class="fa-solid fa-fire text-xl"></i>
+            </div>
+            <span class="font-display text-2xl text-cheddar-400 tracking-wide">R$ 32</span>
+          </div>
+          <h3 class="font-display text-2xl tracking-wide uppercase text-white mb-2">Super Lanche Z Duplo</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Dois burgers caprichados, bacon crocante, queijo, presunto, milho, batata palha e molhos especiais.</p>
+          <button onclick="selecionarItem('Super Lanche Z Duplo')" class="w-full py-2.5 rounded-lg bg-cheddar-500 hover:bg-cheddar-400 text-coal-950 text-sm font-bold transition">
+            Pedir este lanche
+          </button>
+        </div>
+
+        <div class="bg-coal-950 border border-zinc-800 hover:border-cheddar-500/50 rounded-2xl p-6 transition group">
+          <div class="flex justify-between items-start mb-4">
+            <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center text-cheddar-400 group-hover:bg-cheddar-500 group-hover:text-coal-950 transition">
+              <i class="fa-solid fa-drumstick-bite text-xl"></i>
+            </div>
+            <span class="font-display text-2xl text-cheddar-400 tracking-wide">R$ 26</span>
+          </div>
+          <h3 class="font-display text-2xl tracking-wide uppercase text-white mb-2">Lanche de Frango / Calabresa</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-6">Bem servido e preparado na hora, ideal para matar a fome com sabor marcante a qualquer hora da noite.</p>
+          <button onclick="selecionarItem('Lanche de Frango / Calabresa')" class="w-full py-2.5 rounded-lg bg-zinc-900 hover:bg-cheddar-500 hover:text-coal-950 text-zinc-200 text-sm font-semibold transition">
+            Pedir este lanche
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidades & Pedido Rápido -->
+  <section id="pedido-rapido" class="py-20 bg-coal-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div id="modalidades">
+        <span class="text-cheddar-400 text-xs font-bold uppercase tracking-widest">Como Você Prefere</span>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-white mt-2 mb-6">
+          No local, para viagem ou entrega
+        </h2>
+        <p class="text-zinc-400 text-base leading-relaxed mb-8">
+          Seja para reunir a galera, passar na Av. Agenor de Campos voltando da praia ou pedir no conforto de casa, o Super Lanche Z atende você com rapidez e capricho.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-cheddar-500/10 text-cheddar-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">Refeição no Local</h4>
+              <p class="text-zinc-400 text-sm">Aproveite seu lanche quentinho na hora, com atendimento ágil.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-cheddar-500/10 text-cheddar-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">Para Viagem</h4>
+              <p class="text-zinc-400 text-sm">Peça pelo WhatsApp e retire sem perder tempo.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-lg bg-cheddar-500/10 text-cheddar-400 flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-motorcycle"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-white">Entrega Rápida</h4>
+              <p class="text-zinc-400 text-sm">Receba em casa em Mongaguá até às 02:30 da manhã.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulário de Pedido WhatsApp -->
+      <div class="bg-coal-900 border border-zinc-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <h3 class="font-display text-3xl tracking-wide uppercase text-white mb-2">Faça seu Pedido</h3>
+        <p class="text-zinc-400 text-sm mb-6">Preencha abaixo para enviar seu pedido direto no WhatsApp do Super Lanche Z.</p>
+
+        <form id="formPedido" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Seu Nome</label>
+            <input type="text" id="nomePedido" required placeholder="Ex: Rafael Silva" class="w-full bg-coal-950 border border-zinc-800 focus:border-cheddar-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Escolha do Cardápio</label>
+            <select id="itemPedido" class="w-full bg-coal-950 border border-zinc-800 focus:border-cheddar-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+              <option value="Super Lanche Z Duplo">Super Lanche Z Duplo (R$ 32)</option>
+              <option value="X-Burger Especial Z">X-Burger Especial Z (R$ 24)</option>
+              <option value="Lanche de Frango / Calabresa">Lanche de Frango / Calabresa (R$ 26)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Modalidade</label>
+            <select id="modalidadePedido" class="w-full bg-coal-950 border border-zinc-800 focus:border-cheddar-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+              <option value="Entrega">Entrega</option>
+              <option value="Para viagem">Para viagem</option>
+              <option value="Refeição no local">Refeição no local</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-1.5">Endereço / Observações</label>
+            <input type="text" id="obsPedido" placeholder="Ex: Sem cebola, entregar na Rua..." class="w-full bg-coal-950 border border-zinc-800 focus:border-cheddar-500 rounded-lg px-4 py-3 text-sm text-white outline-none transition">
+          </div>
+
+          <button type="submit" class="w-full bg-cheddar-500 hover:bg-cheddar-400 text-coal-950 font-bold py-4 rounded-xl transition flex items-center justify-center gap-2 text-sm mt-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            Enviar Pedido no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avaliações -->
+  <section id="avaliacoes" class="py-20 bg-coal-900 border-y border-zinc-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-cheddar-400 text-xs font-bold uppercase tracking-widest">Avaliações</span>
+          <h2 class="font-display text-4xl sm:text-5xl tracking-wide uppercase text-white mt-2">Quem pede, aprova</h2>
+        </div>
+        <div class="flex items-center gap-3 bg-coal-950 border border-zinc-800 px-4 py-2.5 rounded-xl">
+          <span class="font-display text-2xl text-white">4,7</span>
+          <div class="text-cheddar-400 text-sm">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <span class="text-xs text-zinc-400">(435 avaliações no Google)</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-coal-950 border border-zinc-800 p-6 rounded-2xl">
+          <div class="text-cheddar-400 text-xs mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-zinc-300 text-sm italic mb-4">"Super recomendo, ótimo lanche super bem servido e no ponto."</p>
+          <p class="text-xs font-bold text-white">Avaliação no Google Maps • Mongaguá - SP</p>
+        </div>
+
+        <div class="bg-coal-950 border border-zinc-800 p-6 rounded-2xl">
+          <div class="text-cheddar-400 text-xs mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-zinc-300 text-sm italic mb-4">"Ótima opção em Mongaguá com lanches caprichados e atendimento até tarde."</p>
+          <p class="text-xs font-bold text-white">Avaliação no Google Maps • Mongaguá - SP</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização -->
+  <section id="localizacao" class="py-20 bg-coal-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+        <div class="bg-coal-900 border border-zinc-800 rounded-2xl p-8 flex flex-col justify-between">
+          <div>
+            <span class="text-cheddar-400 text-xs font-bold uppercase tracking-widest">Localização</span>
+            <h2 class="font-display text-4xl tracking-wide uppercase text-white mt-2 mb-6">Onde estamos</h2>
+
+            <div class="space-y-5 text-sm">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-map-pin text-cheddar-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Endereço</p>
+                  <p class="text-zinc-400">Rua Santa Terezinha, Av. Agenor de Campos, 1176, Mongaguá - SP, 11730-000</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-brands fa-whatsapp text-cheddar-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Telefone / WhatsApp</p>
+                  <a href="https://wa.me/5513991260295" target="_blank" class="text-zinc-400 hover:text-cheddar-400 transition">(13) 99126-0295</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i class="fa-regular fa-clock text-cheddar-400 mt-1"></i>
+                <div>
+                  <p class="font-bold text-white">Funcionamento</p>
+                  <p class="text-zinc-400">Aberto • Fecha às 02:30</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-zinc-800 flex flex-wrap gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&query=Super+Lanche+Z+Rua+Santa+Terezinha,+Av.+Agenor+de+Campos,+1176+-+Mongagua+-+SP" target="_blank" class="bg-coal-800 hover:bg-zinc-700 text-white text-xs font-bold px-4 py-3 rounded-lg transition flex items-center gap-2">
+              <i class="fa-solid fa-diamond-turn-right text-cheddar-400"></i>
+              Ver Rota no Google Maps
+            </a>
+            <a href="https://instagram.com" target="_blank" class="bg-coal-800 hover:bg-zinc-700 text-white text-xs font-bold px-4 py-3 rounded-lg transition flex items-center gap-2">
+              <i class="fa-brands fa-instagram text-cheddar-400"></i>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-zinc-800 min-h-[340px]">
+          <iframe
+            src="https://maps.google.com/maps?q=Rua%20Santa%20Terezinha,%20Av.%20Agenor%20de%20Campos,%201176%20-%20Mongagu%C3%A1%20-%20SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0; min-height: 340px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-coal-950 border-t border-zinc-900 py-8 text-center text-xs text-zinc-500">
+    <div class="max-w-6xl mx-auto px-4">
+      <p class="font-display text-lg text-zinc-300 uppercase tracking-wider mb-1">Super Lanche Z</p>
+      <p>Rua Santa Terezinha, Av. Agenor de Campos, 1176, Mongaguá - SP • (13) 99126-0295</p>
+    </div>
+  </footer>
+
+  <script>
+    function selecionarItem(nomeItem) {
+      const select = document.getElementById('itemPedido');
+      select.value = nomeItem;
+      document.getElementById('pedido-rapido').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('nomePedido').focus();
+    }
+
+    document.getElementById('formPedido').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nomePedido').value;
+      const item = document.getElementById('itemPedido').value;
+      const modalidade = document.getElementById('modalidadePedido').value;
+      const obs = document.getElementById('obsPedido').value;
+
+      let texto = `Olá, Super Lanche Z! Gostaria de fazer um pedido:\n\n` +
+                  `*Nome:* ${nome}\n` +
+                  `*Item:* ${item}\n` +
+                  `*Modalidade:* ${modalidade}`;
+
+      if (obs.trim() !== '') {
+        texto += `\n*Observações:* ${obs}`;
+      }
+
+      const url = `https://wa.me/5513991260295?text=${encodeURIComponent(texto)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
